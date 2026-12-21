@@ -1,120 +1,53 @@
-# Hi, I'm Umesh Zure 👋
+# Hi, I'm Umesh Zure
 
-Senior Analytics Professional with experience across Banking Risk Analytics, Retail & FMCG Analytics, Manufacturing Analytics, SAS Development, Python Modernization, Business Intelligence and AI\-powered Analytics Solutions.
+**Senior Data & Analytics Professional | Banking Risk | Retail & FMCG | Manufacturing**
 
-## Core Domain Expertise
+12 years across Banking Credit Risk & Stress Testing, Retail/FMCG Analytics, and Manufacturing Analytics. Core work in SAS, SQL and Python, now modernising to Databricks, Azure AI, GenAI and RAG.
 
-🏦 Banking & Risk Analytics
+📍 Mumbai, India | Flexible for relocation | Immediate joiner  
+🔗 GitHub: https://github.com/UZureAIEngineer
 
-- Credit Risk Analytics
-- Stress Testing
-- Risk & Regulatory Reporting
-- Model Development & Validation
-- Portfolio Analytics
-- Expected Credit Loss (ECL)
+---
 
-🛒 Retail & FMCG Analytics
+## Featured Projects
 
-- Customer Analytics
-- Retail Performance Analytics
-- Pricing Analytics
-- Promotion Effectiveness
-- Category Analytics
-- Demand Forecasting
-- Omnichannel Analytics
+### 1. [Banking Stress Testing & Credit Risk Analytics](https://github.com/UZureAIEngineer/Enterprise-Banking-Stress-Testing-Credit-Risk-Analytics-Platform)
+**200K synthetic portfolio: Retail 100K + Wholesale 100K**  
+PD, LGD, EAD, ECL and stress testing scenarios. Modules 01-10 completed: Portfolio Generation, Credit Risk Analytics, PD/LGD/EAD Modelling, ECL, Stress Testing, Executive Dashboard, SAS vs Python Benchmarking.  
+`SAS` `Python` `SQL` `Power BI`
 
-🏭 Manufacturing Analytics
+### 2. [Retail & FMCG Analytics Platform](https://github.com/UZureAIEngineer/Retail-Analytics-Platform)
+Customer Segmentation, Churn, Store Performance, Pricing, Promotions, Category Analytics, Demand Forecasting and Omnichannel Analytics.  
+`Python` `SQL` `Power BI`
 
-- Industrial Analytics
-- Operational Reporting
-- Process Analytics
-- Manufacturing Performance Monitoring
+### 3. [Business Analytics Statistical Projects](https://github.com/UZureAIEngineer/Business-Analytics-Statistical-Projects)
+Statistical analysis for Business Analyst roles: hypothesis testing, regression, A/B testing and business problem solving in Python.  
+`Python` `Statistics` `Jupyter Notebook`
 
-## Technology Expertise
+### 4. [Banking RAG Assistant](https://github.com/UZureAIEngineer/Banking-RAG-Assistant)
+Enterprise Banking RAG Assistant using Python, Vector Search and Generative AI for knowledge retrieval across Risk Analytics, Regulatory Reporting and Stress Testing.  
+`Python` `RAG` `GenAI` `Vector Search`
 
-- SAS
-- Python
-- SQL
-- Power BI
-- Git & GitHub
-- Azure
-- Azure AI Foundry
-- Generative AI
-- Agentic AI
-- Retrieval\-Augmented Generation (RAG)
+---
 
-## Featured GitHub Platforms
+## Core Expertise
 
-### V1 – Traditional Banking Stress Testing Framework
+**Banking & Risk:** Credit Risk, Retail & Wholesale Stress Testing, PD/LGD/EAD, ECL (IFRS 9), Basel, Risk & Regulatory Reporting, Portfolio Analytics
 
-Enterprise\-style SAS Stress Testing Platform covering:
+**Retail & FMCG:** Customer Analytics, Pricing, Promotion Effectiveness, Category Analytics, Demand Forecasting, Omnichannel Analytics
 
-- Portfolio Preparation
-- Risk Segmentation
-- Scenario Creation
-- PD Modelling
-- LGD Modelling
-- EAD Calculations
-- ECL Analytics
-- Regulatory Reporting
+**Manufacturing:** EV Battery & Industrial Analytics, Operational Reporting, Process Analytics
 
-### V3 – SAS to Python Migration Framework
+## Technology
 
-Modernized implementation of traditional banking analytics processes using Python.
+`SAS` `Python` `SQL` `PostgreSQL` `Power BI` `Databricks` `Azure` `Azure AI` `GenAI` `Agentic AI` `RAG` `Git & GitHub`
 
-### V5 – Risk & Regulatory Reporting Framework
+---
 
-End\-to\-end reporting platform supporting risk analytics, regulatory reporting and executive dashboards.
+## Current Focus
 
-### V6 – Statistical Risk Modelling Framework
+- Retail & Wholesale Stress Testing execution: PRA BCST, group internal stress testing, IFRS 9 ECL
+- SAS to Python migration for banking analytics
+- Azure AI, RAG and Agentic AI applications for banking and retail
 
-Advanced statistical modelling platform covering machine learning, scorecards, validation and model governance concepts.
-
-### Retail & FMCG Analytics Platform
-
-Comprehensive retail analytics platform covering:
-
-- Customer Segmentation
-- Customer Churn Analytics
-- Demand Forecasting
-- Pricing Analytics
-- Promotion Analytics
-- Category Analytics
-- Omnichannel Analytics
-- AI\-powered Retail Insights
-
-## Current Focus Areas
-
-- Enterprise Python Development
-- SAS Modernization
-- Risk Analytics Platforms
-- Retail & FMCG Analytics
-- Azure AI Solutions
-- Generative AI Applications
-- Agentic AI Systems
-- RAG Architectures
-
-## Professional Mission
-
-To combine deep domain expertise in Banking, Retail and Manufacturing with modern AI, Analytics and Cloud technologies to build scalable data\-driven business solutions.
-
-
-## GitHub Portfolio Roadmap
-
-
-🚧 Banking Analytics Platform
-
-🚧 Retail & FMCG Analytics Platform
-
-
-⏳ E-Commerce Analytics Platform
-
-⏳ EV Manufacturing Analytics Platform
-
-⏳ Azure AI Solution Accelerators
-
-
-
-
-
-
+> Combining deep domain expertise in Banking, Retail and Manufacturing with modern AI, Analytics and Cloud technologies to build scalable, data-driven business solutions.
