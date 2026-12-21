@@ -13,7 +13,7 @@
 
 ### 1. [Banking Stress Testing & Credit Risk Analytics](https://github.com/UZureAIEngineer/Enterprise-Banking-Stress-Testing-Credit-Risk-Analytics-Platform)
 **200K synthetic portfolio: Retail 100K + Wholesale 100K**  
-Rule-based PD/LGD/EAD assignment, ECL and stress testing scenarios. Modules 01-10 completed: Portfolio Generation, Credit Risk Analytics, Rule-Based PD/LGD/EAD, ECL, IFRS 9 Staging, Stress Testing, Executive Dashboard, SAS vs Python Benchmarking.  
+Rule-based PD/LGD/EAD assignment, ECL and stress testing scenarios. Modules 01-10 completed: Portfolio Generator, Risk Feature Engineering, Risk Segmentation, PD/LGD/EAD Analytics, ECL Calculation, Stress Testing, Executive Dashboard, SAS vs Python Benchmarking.  
 `SAS` `Python` `SQL` `Power BI`
 
 ### 2. [Retail & FMCG Analytics Platform](https://github.com/UZureAIEngineer/Retail-Analytics-Platform)
