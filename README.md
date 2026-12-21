@@ -2,7 +2,7 @@
 
 **Senior Data & Analytics Professional | Banking Risk | Retail & FMCG | Manufacturing**
 
-12 years across Banking Credit Risk & Stress Testing, Retail/FMCG Analytics, and Manufacturing Analytics. Core work in SAS, SQL and Python, now modernising to Databricks, Azure AI, GenAI and RAG.
+14 years across Banking Credit Risk & Stress Testing, Retail/FMCG Analytics, and Manufacturing Analytics. Core work in SAS, SQL and Python, now modernising to Databricks, Azure AI, GenAI and RAG.
 
 📍 Mumbai, India | Flexible for relocation | Immediate joiner  
 🔗 GitHub: https://github.com/UZureAIEngineer
