@@ -32,10 +32,10 @@ Every module auto-captures date, time, timestamp, run_id and portfolio size, and
 
 | Stage | Scale / Location | Approach | Status |
 | :--- | :--- | :--- | :--- |
-| **Local Retail Analytics** | Notebooks 01-11 | Python, Pandas, RFM, Churn, Forecasting, A/B Testing | Completed |
+| **Retail Analytics** | Notebooks 01-11 | Python, Pandas, RFM, Churn, Forecasting, A/B Testing | Completed |
 | **Enterprise RMS** | RMS_Enterprise / Notebooks 12-17 | Databricks, PySpark, Delta Lake, Bronze-Silver-Gold ELT | Completed |
 
-**Local Track (01-11):** Data Exploration, Retail EDA, Executive Dashboard Data Prep, Customer Segmentation RFM, Churn Analytics, Demand Forecasting, AI Retail Insights, Marketing Analytics, A/B Testing, Budget Forecasting, Retail Measurement Analytics.
+**Retail small scale Track (01-11):** Data Exploration, Retail EDA, Executive Dashboard Data Prep, Customer Segmentation RFM, Churn Analytics, Demand Forecasting, AI Retail Insights, Marketing Analytics, A/B Testing, Budget Forecasting, Retail Measurement Analytics.
 
 **Enterprise RMS Track (12-17):** Canada RMS Data Generator, RMS Data Profiling & ELT Framework, Bronze Layer, Silver Layer, Gold Layer, RMS Modernization Framework.
 
